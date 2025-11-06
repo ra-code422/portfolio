@@ -94,6 +94,10 @@ a {
     gap: 30px;
     margin-bottom: 30px;
 }
+.socil-media i:hover {
+    color: #fff;
+    box-shadow: 2px -1px 28px -6px #f49818;
+}
 
 .media i {
     min-height: 50px;
@@ -141,8 +145,11 @@ a {
     box-shadow: 2px -1px 28px -6px #f49818;
     font-weight: 600;
 }
+.btn button:hover{
+    background-color: #d88f29;
+}
 
-.section2 {
+#section2 {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -193,7 +200,7 @@ h2 span {
     margin: 40px 0;
 }
 
-.section3 {
+#section3 {
     height: 80vh;
     display: flex;
     justify-content: center;
@@ -201,9 +208,9 @@ h2 span {
     flex-direction: column;
 }
 
-.section3 h2,
-.section4 h2,
-.section5 h2 {
+#section3 h2,
+#section4 h2,
+#section5 h2 {
     font-size: 2.6rem;
     font-weight: 700;
 
@@ -252,7 +259,7 @@ h2 span {
     color: #f49818;
 }
 
-.section4 {
+#section4 {
     height: 100vh;
     display: flex;
     flex-direction: column;
@@ -333,7 +340,7 @@ h2 span {
     transform: scale(1.1);
 }
 
-.section5 {
+#section5 {
     height: 80vh;
     display: flex;
     justify-content: center;
@@ -414,14 +421,14 @@ footer {
     }
 
     .section1,
-    .section2 {
+    #section2 {
         height: 80vh;
         padding: 60px;
         gap: 100px;
         text-align: justify;
     }
 
-    .section3 {
+    #section3 {
         height: 80vh;
     }
 
@@ -431,7 +438,7 @@ footer {
         margin-top: 30px;
     }
 
-    .section4 {
+    #section4 {
         height: 100vh;
     }
 
@@ -449,7 +456,7 @@ footer {
         height: 35vh;
     }
 
-    .section5 {
+    #section5 {
         height: 90vh;
     }
 
@@ -483,14 +490,14 @@ footer {
     .navbar,
     .card,
     .picture,
-    .section2,
+    #section2,
     .section1 {
         padding: 20px;
     }
 
 
     .section1,
-    .section2 {
+    #section2 {
         gap: 50px;
     }
 
@@ -519,7 +526,7 @@ footer {
         font-size: 1.2rem;
     }
 
-    .section3 {
+    #section3 {
         height: 80vh;
     }
 
@@ -555,7 +562,7 @@ footer {
         height: 20vh;
     }
 
-    .section5 {
+    #section5 {
         height: 70vh;
 
     }
@@ -609,7 +616,7 @@ footer {
     .navbar,
     .card,
     .picture,
-    .section2,
+    #section2,
     .section1 {
         padding: 20px;
     }
@@ -619,10 +626,14 @@ footer {
     }
 
     .section1,
-    .section2 {
+    #section2 {
         flex-direction: column-reverse;
         text-align: center;
         justify-content: space-around;
+    }
+    .section1 .image{
+        width: 400px;
+        height: 400px;
     }
 
     .image2 {
@@ -651,7 +662,7 @@ footer {
         font-size: 1rem;
     }
 
-    .section2 {
+    #section2 {
         margin-top: 100px;
         flex-direction: column;
         text-align: center;
@@ -669,7 +680,7 @@ footer {
         font-size: 1rem;
     }
 
-    .section3 {
+    #section3 {
 
         height: 100vh;
         margin-top: 200px;
@@ -684,11 +695,11 @@ footer {
         width: 100%;
     }
 
-    .section4 {
+    #section4 {
         margin-top: 200px;
     }
 
-    .section5 {
+    #section5 {
         height: 100vh;
     }
 
@@ -706,17 +717,17 @@ footer {
 
 @media (max-width:425px) {
 
-    .section3 h2,
-    .section4 h2,
-    .section5 h2 {
+    #section3 h2,
+    #section4 h2,
+    #section5 h2 {
         font-size: 2rem;
     }
 
-    .section4 {
+    #section4 {
         height: 100vh;
     }
 
-    .section5 {
+    #section5 {
         margin-top: 0;
         text-align: center;
     }
@@ -730,6 +741,14 @@ footer {
 
     .image3 {
         height: 14vh;
+    }
+    .section1 .image{
+        width: 300px;
+        height: 300px;
+    }
+    #section2 .image2{
+        width: 300px;
+        height: 300px;
     }
     .address{
         justify-content: center;
@@ -768,7 +787,7 @@ footer {
         width: 300px;
         height: 300px;
     }
-    .section2 .image2{
+    #section2 .image2{
         width: 300px;
         height: 300px;
     }

@@ -1,0 +1,781 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #191f36;
+    color: #fff;
+    font-family: 'nunito', sans-serif;
+
+}
+
+a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #191f36;
+    z-index: 1;
+    padding: 25px;
+
+}
+
+.navbar .logo {
+    font-weight: 700;
+    font-size: 2.5rem;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    list-style: none;
+    margin-left: 35px;
+}
+
+.navbar ul li a {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.navbar ul li a:hover,
+.navbar ul li.active a {
+    color: #f49818;
+}
+
+.menu {
+    display: none;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.section1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80vh;
+    padding: 60px 60px 0;
+    gap: 20px;
+}
+
+.myself {
+    width: 60%;
+}
+
+.myself h1 {
+    font-size: 5.6rem;
+}
+
+.myself h3 {
+    font-size: 3.2rem;
+}
+
+.myself p {
+    font-size: 1.6rem;
+    margin: 10px 0 20px;
+}
+
+.socil-media {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.media i {
+    min-height: 50px;
+    min-width: 50px;
+    font-size: 2rem;
+    border-radius: 30px;
+    border: solid #f49818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #f49818;
+}
+
+.section1 .image {
+    height: 500px;
+    width: 500px;
+    animation: bouge 3s ease-in-out infinite alternate;
+    border-radius: 50%;
+}
+
+.section1 .image img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: solid 30px;
+
+}
+
+@keyframes bouge {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(50px);
+    }
+}
+
+.btn button {
+    padding: 18px;
+    width: 200px;
+    border-radius: 30px;
+    background-color: #f49818;
+    border: none;
+    box-shadow: 2px -1px 28px -6px #f49818;
+    font-weight: 600;
+}
+
+.section2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80vh;
+    padding: 60px 60px 0;
+    gap: 20px;
+    background-color: #262b40;
+}
+
+.image2 {
+    height: 550px;
+    width: 550px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px 50% 10px 10px;
+
+}
+
+.image2 img {
+    height: 90%;
+    width: 90%;
+    border-radius: 50%;
+
+}
+
+.about-me {
+    width: 60%;
+}
+
+h2 span {
+    color: #F8A113;
+}
+
+.about-me h2 {
+    font-size: 4.6rem;
+    font-weight: 700;
+}
+
+.about-me h3 {
+    font-size: 2.6rem;
+    font-weight: 700;
+}
+
+.about-me p {
+    font-size: 1.6rem;
+    margin: 40px 0;
+}
+
+.section3 {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.section3 h2,
+.section4 h2,
+.section5 h2 {
+    font-size: 2.6rem;
+    font-weight: 700;
+
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+}
+
+
+.web {
+    width: 30vw;
+    height: 35vh;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+    background-color: #262b40;
+    font-weight: 700;
+    border-radius: 15px;
+
+
+}
+
+.web:hover {
+    border: solid #f49818;
+}
+
+
+.web p {
+    margin: 20px 0px 30px;
+}
+
+.web h3 {
+    margin: 20px 0px;
+    font-weight: 700;
+    font-size: 2rem;
+
+
+}
+
+.web i {
+    font-size: 7rem;
+    color: #f49818;
+}
+
+.section4 {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #262b40;
+
+}
+
+.picture {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+    width: 90%;
+
+}
+
+.image3 {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    width: 100%;
+    height: 35vh;
+}
+
+.image3 img {
+    width: 100%;
+    height: 100%;
+    border-radius: 20px;
+    cursor: pointer;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.image3-fond {
+    position: absolute;
+    inset: 0;
+    /* équivaut à top:0; left:0; right:0; bottom:0 */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    transform: translateY(100%);
+    background: linear-gradient(to top, rgba(244, 152, 24, 0.7), rgba(0, 0, 0, 0));
+    transition: transform 0.5s ease;
+    line-height: 30px;
+}
+
+.icon-image {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    transition: transform 0.3s ease;
+}
+
+.icon-image i {
+    color: black;
+}
+
+.image3:hover img {
+    transform: scale(1.1);
+    filter: brightness(0.7);
+}
+
+.image3:hover .image3-fond {
+    transform: translateY(0);
+}
+
+.image3:hover .icon-image {
+    transform: scale(1.1);
+}
+
+.section5 {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.address {
+    display: flex;
+    gap: 40px;
+    width: 90%;
+    height: 80%;
+    margin-top: 20px;
+
+}
+
+.address iframe {
+    width: 40%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.presentation {
+    width: 60%;
+}
+
+.presentation input,
+textarea {
+    width: 46%;
+    padding: 30px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    border-radius: 10px;
+    background-color: #262b40;
+    outline: none;
+    border: #191f36;
+    color: white;
+}
+
+.presentation textarea {
+    width: 95%;
+    height: 40vh;
+    resize: none;
+}
+
+.presentation .btn {
+    text-align: center;
+}
+
+footer {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #262b40;
+    padding: 60px;
+}
+
+.icone-footer {
+    width: 60px;
+    height: 60px;
+    border-radius: 6px;
+    background-color: #f49818;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.icone-footer i {
+    color: #191f36;
+    font-size: 2.4rem;
+}
+
+@media (max-width:1440px) {
+    .navbar {
+        padding: 25px ;
+    }
+
+    .section1,
+    .section2 {
+        height: 80vh;
+        padding: 60px;
+        gap: 100px;
+        text-align: justify;
+    }
+
+    .section3 {
+        height: 80vh;
+    }
+
+    .web {
+        width: 30vw;
+        height: 38vh;
+        margin-top: 30px;
+    }
+
+    .section4 {
+        height: 100vh;
+    }
+
+    .picture {
+        width: auto;
+    }
+
+    .image3 {
+        width: 30vw;
+        height: 35vh;
+    }
+
+    .image3-fond {
+        width: 30vw;
+        height: 35vh;
+    }
+
+    .section5 {
+        height: 90vh;
+    }
+
+    .address {
+        gap: 20px;
+        width: 95%;
+        height: 50%;
+        justify-content: center;
+    }
+
+    .address iframe {
+        width: 50%;
+    }
+
+    .presentation textarea {
+        height: 24vh;
+    }
+
+    footer {
+        width: 100%;
+        height: 10vh;
+        justify-content: space-between;
+    }
+}
+
+@media (max-width:1024px) {
+    .navbar {
+        padding: 25px 0;
+    }
+
+    .navbar,
+    .card,
+    .picture,
+    .section2,
+    .section1 {
+        padding: 20px;
+    }
+
+
+    .section1,
+    .section2 {
+        gap: 50px;
+    }
+
+    .myself h1 {
+        font-size: 4.6rem;
+    }
+
+    .myself h3 {
+        font-size: 2.2rem;
+    }
+
+    .myself p {
+        font-size: 1.2rem;
+    }
+
+    .about-me h2 {
+        font-size: 3.6rem;
+    }
+
+    .about-me h3 {
+        font-size: 2rem;
+        font-weight: 700;
+    }
+
+    .about-me p {
+        font-size: 1.2rem;
+    }
+
+    .section3 {
+        height: 80vh;
+    }
+
+    .card {
+        gap: 20px;
+    }
+
+    .web {
+        width: 32vw;
+        height: 34vh;
+        padding: 18px;
+        margin-top: 30px;
+    }
+
+    .web p {
+        font-size: 14px;
+    }
+
+    .web h3 {
+        font-size: 1.6rem;
+    }
+
+    .web i {
+        font-size: 6rem;
+    }
+
+    .picture {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .image3 {
+        width: 100%;
+        height: 20vh;
+    }
+
+    .section5 {
+        height: 70vh;
+
+    }
+
+    .address {
+        gap: 20px;
+        width: 100%;
+        height: 50%;
+        margin-top: 20px;
+
+    }
+
+    .address iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+    .presentation {
+        width: 100%;
+    }
+
+    .presentation input,
+    textarea {
+        width: 45%;
+    }
+
+    .presentation textarea {
+        width: 94%;
+        height: 12vh;
+    }
+
+}
+
+@media (max-width:768px) {
+    .navbar .logo{
+        font-size: 1.5rem;
+    }
+    .menu {
+        display: block;
+    }
+
+    .navbar ul {
+        position: absolute;
+        top: 80px;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+    }
+
+    .navbar,
+    .card,
+    .picture,
+    .section2,
+    .section1 {
+        padding: 20px;
+    }
+
+    .navbar ul li {
+        margin: 20px 0;
+    }
+
+    .section1,
+    .section2 {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: space-around;
+    }
+
+    .image2 {
+        width: 400px;
+        height: 400px;
+    }
+
+    .socil-media {
+        justify-content: center;
+    }
+
+    .myself,
+    .about-me {
+        width: 100%;
+    }
+
+    .myself h1 {
+        font-size: 3.5rem;
+    }
+
+    .myself h3 {
+        font-size: 1.7rem;
+    }
+
+    .myself p {
+        font-size: 1rem;
+    }
+
+    .section2 {
+        margin-top: 100px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-me h2 {
+        font-size: 2.6rem;
+    }
+
+    .about-me h3 {
+        font-size: 1.7rem;
+    }
+
+    .about-me p {
+        font-size: 1rem;
+    }
+
+    .section3 {
+
+        height: 100vh;
+        margin-top: 200px;
+    }
+
+    .card {
+        flex-direction: column;
+
+    }
+
+    .web {
+        width: 100%;
+    }
+
+    .section4 {
+        margin-top: 200px;
+    }
+
+    .section5 {
+        height: 100vh;
+    }
+
+    .address {
+        flex-direction: column;
+        width: 100%;
+        height: 80%;
+    }
+
+    .name {
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width:425px) {
+
+    .section3 h2,
+    .section4 h2,
+    .section5 h2 {
+        font-size: 2rem;
+    }
+
+    .section4 {
+        height: 100vh;
+    }
+
+    .section5 {
+        margin-top: 0;
+        text-align: center;
+    }
+
+    .picture {
+        grid-template-columns: 1fr;
+        width: 95%;
+        margin-top: 0px;
+        gap: 15px;
+    }
+
+    .image3 {
+        height: 14vh;
+    }
+    .address{
+        justify-content: center;
+        align-items: center;
+    }
+
+    .address iframe{
+        width: 95%;
+    }
+
+    .name {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .name input {
+        width: 90%;
+        padding: 20px;
+
+    }
+    .presentation textarea {
+        width: 89%;
+    }
+    footer {
+        flex-direction: column-reverse;
+        font-size: 12px;
+        gap: 20px;
+    }
+
+}
+@media (max-width:375px) {
+    .section1 .image{
+        width: 300px;
+        height: 300px;
+    }
+    .section2 .image2{
+        width: 300px;
+        height: 300px;
+    }
+    footer{
+        font-size: 8px;
+    }
+    .icone-footer {
+        margin-top: 100px;
+    }
+}
